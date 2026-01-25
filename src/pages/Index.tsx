@@ -335,7 +335,7 @@ const Index = () => {
                 {!loading && featuredProperties.length === 0 && (
                   <p className="text-center col-span-full text-gray-500">
                     {t(
-                      "propertiesSection.noResults",
+                      "propertyCard.noResults",
                       "No nearby properties found",
                     )}
                   </p>

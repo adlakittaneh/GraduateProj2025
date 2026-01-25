@@ -74,6 +74,9 @@
     "title": "عقارات مميزة"
   },
   "propertyCard": {
+    "searchResults":"نتائج البحث",
+    "tit":"النتائج",
+    "noResults": "لا توجد عقارات للعرض",
     "ownerInfo": "معلومات المالك",
     "ownerPhone":"هاتف المالك",
     "ownerEmail":"البريد الإلكتروني للمالك",

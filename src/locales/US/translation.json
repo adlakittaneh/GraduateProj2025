@@ -66,6 +66,9 @@
     "title": "Featured Properties"
   },
   "propertyCard": {
+    "searchResults":"Search Results",
+    "title":"Results",
+    "noResults": "No properties to display",
     "ownerInfo": "Owner Information",
     "ownerPhone":"Owner Phone",
     "ownerEmail":"Owner Email",
